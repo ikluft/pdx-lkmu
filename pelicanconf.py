@@ -33,6 +33,7 @@ MENUITEMS = (
 # from original example, appears to be ignored by Blue Penguin theme
 LINKS = (
     ("🗓️ iCalendar for PDX Linux Kernel Meetup", "https://ikluft.github.io/pdx-lkmu/calendar.ics"),
+    ("🌦️ Downtown Portland weather", "https://forecast.weather.gov/MapClick.php?lon=-122.692&lat=45.534"),
     ("✉️ Google Groups discussion for PDX Linux Kernel Meetup", "https://groups.google.com/g/pdxkernel"),
     # ("Pelican", "https://getpelican.com/"),
 )
